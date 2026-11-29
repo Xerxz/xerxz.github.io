@@ -116,7 +116,7 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Vice 6 Companion &middot; Last updated: November 18, 2026</p>
+    <p class="updated">Vice 6 Companion &middot; Last updated: November 29, 2026</p>
 
     <p>
       Vice 6 Companion ("the app") is an unofficial, fan-made companion for
@@ -129,8 +129,8 @@
     <p>
       The app does not run its own analytics. The countdown, intel, news and
       the offline community map are bundled in the app and work without an
-      account. Only the optional Squad feature, described below, uses an
-      account.
+      account. Only the optional Squad feature and the optional AI guide,
+      described below, use an account.
     </p>
 
     <h2>Squad (optional account)</h2>
@@ -172,6 +172,24 @@
       <a href="mailto:xerxz5115@gmail.com">xerxz5115@gmail.com</a> from the
       address on your account. Reports about rule-breaking may be kept for
       up to 90 days to handle abuse, then deleted.
+    </p>
+
+    <h2>AI guide (optional)</h2>
+    <p>
+      The AI guide answers questions about the game. If you use it, the
+      question you type, the last few messages of that chat and your app
+      language are sent to a Google Cloud Function and answered by Google's
+      Gemini model on Vertex AI, using only the app's own guide data.
+    </p>
+    <ul>
+      <li>To limit use, the app signs you in to Firebase Authentication with an anonymous ID (or uses your Squad account if you have one). Cloud Firestore stores how many questions that ID asked today.</li>
+      <li>Firebase App Check confirms that requests come from the genuine app.</li>
+      <li>Questions are not stored by us, are not used to build a profile of you and are not sold. Google processes them under its Google Cloud terms and does not use them to train its models.</li>
+      <li>Each answer has a "Report answer" link that opens an email to us with that question and answer, so you can flag wrong or offensive answers.</li>
+    </ul>
+    <p>
+      Please don't type personal information into the guide. AI answers can
+      be wrong.
     </p>
 
     <h2>Data stored on your device</h2>
